@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>心と体をほぐす 肩こり解消ストレッチ</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500&family=Quicksand:wght@400;500&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Noto Sans JP', sans-serif;
+            background-color: #fdf8f5;
+            color: #5a4a42;
+        }
+        .font-serif-custom {
+            font-family: 'Quicksand', 'Noto Sans JP', sans-serif;
+        }
+        .hero-gradient {
+            background: linear-gradient(135deg, #fcece2 0%, #f7d7c4 100%);
+        }
+        .card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(10px);
+            border-radius: 24px;
+            transition: transform 0.3s ease;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+        }
+        .btn-primary {
+            background-color: #e6a4a4;
+            color: white;
+            padding: 12px 32px;
+            border-radius: 50px;
+            transition: all 0.3s ease;
+            display: inline-block;
+        }
+        .btn-primary:hover {
+            background-color: #d48e8e;
+            box-shadow: 0 4px 15px rgba(230, 164, 164, 0.4);
+        }
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 40px;
+            height: 3px;
+            background-color: #e6a4a4;
+            margin: 12px auto;
+            border-radius: 2px;
+        }
+        .icon-box {
+            background-color: #f7d7c4;
+            width: 60px;
+            height: 60px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            margin-bottom: 16px;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .animate-fadeIn {
+            animation: fadeIn 1s ease forwards;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="py-6 px-4 flex justify-between items-center max-w-6xl mx-auto">
+        <h1 class="text-xl font-medium tracking-wider text-pink-300 font-serif-custom">Relaxy Stretch</h1>
+        <nav class="hidden md:flex space-x-8 text-sm opacity-80">
+            <a href="#about" class="hover:text-pink-400">About</a>
+            <a href="#stretches" class="hover:text-pink-400">Stretches</a>
+            <a href="#contact" class="hover:text-pink-400">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-gradient min-h-[70vh] flex items-center justify-center px-4 overflow-hidden relative">
+        <div class="max-w-4xl w-full text-center z-10 animate-fadeIn">
+            <span class="inline-block px-4 py-1 bg-white/50 rounded-full text-sm mb-6">Slow Down Your Day</span>
+            <h2 class="text-3xl md:text-5xl font-medium mb-6 leading-relaxed">
+                頑張る自分を、<br>
+                優しくほぐす時間。
+            </h2>
+            <p class="text-lg opacity-80 mb-10 max-w-lg mx-auto">
+                家事やデスクワークで凝り固まった肩。呼吸を整えて、心も体もリセットしましょう。
+            </p>
+            <a href="#stretches" class="btn-primary">ストレッチを始める</a>
+        </div>
+        <!-- Decorative Elements -->
+        <div class="absolute -top-20 -left-20 w-64 h-64 bg-pink-100 rounded-full blur-3xl opacity-50"></div>
+        <div class="absolute -bottom-20 -right-20 w-80 h-80 bg-orange-100 rounded-full blur-3xl opacity-50"></div>
+    </section>
+
+    <!-- Intro Section -->
+    <section id="about" class="py-20 px-4 max-w-4xl mx-auto text-center">
+        <h3 class="text-2xl font-medium section-title mb-8">なぜ肩がこるの？</h3>
+        <p class="leading-loose opacity-80">
+            現代の女性は、スマートフォンの使用や長時間のデスクワーク、精神的なストレスなどにより、無意識に肩に力が入ってしまいがちです。
+            筋肉が緊張し、血行が滞ることで「重い」「痛い」といった感覚が生まれます。
+            大切なのは、1日5分でも「自分の体に意識を向ける」ことです。
+        </p>
+    </section>
+
+    <!-- Stretches Section -->
+    <section id="stretches" class="py-20 bg-[#fefcfb] px-4">
+        <div class="max-w-6xl mx-auto">
+            <h3 class="text-2xl font-medium text-center section-title mb-16">お家で簡単、3つのストレッチ</h3>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Stretch 1 -->
+                <div class="card p-8 border border-pink-50">
+                    <div class="icon-box mx-auto">
+                        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M14.828 14.828a4 4 0 01-5.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                    </div>
+                    <h4 class="text-xl font-medium text-center mb-4">首の横伸ばし</h4>
+                    <p class="text-sm opacity-70 mb-6 text-center">首から肩にかけてのラインを優しく伸ばします。</p>
+                    <ul class="text-sm space-y-3 opacity-80">
+                        <li>1. 背筋を伸ばして座ります。</li>
+                        <li>2. 右手を左の耳の上に添えます。</li>
+                        <li>3. 吐く息で首を右にゆっくり倒します。</li>
+                        <li>4. 20秒キープして反対側も同様に。</li>
+                    </ul>
+                </div>
+
+                <!-- Stretch 2 -->
+                <div class="card p-8 border border-pink-50">
+                    <div class="icon-box mx-auto">
+                        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-7.714 2.143L11 21l-2.286-6.857L1 12l7.714-2.143L11 3z"></path></svg>
+                    </div>
+                    <h4 class="text-xl font-medium text-center mb-4">肩甲骨回し</h4>
+                    <p class="text-sm opacity-70 mb-6 text-center">天使の羽を動かすように大きく回します。</p>
+                    <ul class="text-sm space-y-3 opacity-80">
+                        <li>1. 両手の指先を肩に乗せます。</li>
+                        <li>2. 肘で大きな円を描くように回します。</li>
+                        <li>3. 寄せる時にしっかり肩甲骨を意識。</li>
+                        <li>4. 前回し・後ろ回し各10回ずつ。</li>
+                    </ul>
+                </div>
+
+                <!-- Stretch 3 -->
+                <div class="card p-8 border border-pink-50">
+                    <div class="icon-box mx-auto">
+                        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"></path></svg>
+                    </div>
+                    <h4 class="text-xl font-medium text-center mb-4">背中の合掌</h4>
+                    <p class="text-sm opacity-70 mb-6 text-center">胸を開き、深い呼吸を促します。</p>
+                    <ul class="text-sm space-y-3 opacity-80">
+                        <li>1. 背中の後ろで両手を組みます。</li>
+                        <li>2. 鼻から吸って、吐きながら拳を下へ。</li>
+                        <li>3. 斜め上に視線を上げ、3呼吸キープ。</li>
+                        <li>4. 肩の力が抜けるのを感じます。</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tips Section -->
+    <section class="py-20 px-4 bg-pink-50/30">
+        <div class="max-w-4xl mx-auto flex flex-col md:flex-row items-center gap-12">
+            <div class="md:w-1/2 rounded-3xl overflow-hidden shadow-sm">
+                <div class="bg-gray-200 h-64 flex items-center justify-center text-gray-500 italic">
+                    
+                </div>
+            </div>
+            <div class="md:w-1/2">
+                <h3 class="text-2xl font-medium mb-6">効果を高めるポイント</h3>
+                <div class="space-y-6 opacity-80">
+                    <div>
+                        <h5 class="font-medium text-pink-400 mb-1">ゆっくりとした深い呼吸</h5>
+                        <p class="text-sm">呼吸を止めると筋肉は緊張します。吐く息を長く意識しましょう。</p>
+                    </div>
+                    <div>
+                        <h5 class="font-medium text-pink-400 mb-1">お風呂上がりがベスト</h5>
+                        <p class="text-sm">体が温まっている時は筋肉が伸びやすく、リラックス効果も高まります。</p>
+                    </div>
+                    <div>
+                        <h5 class="font-medium text-pink-400 mb-1">無理をしない</h5>
+                        <p class="text-sm">「気持ちいい」と感じる範囲で止めるのが、心身を癒すコツです。</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="py-12 px-4 text-center border-t border-pink-50">
+        <p class="text-sm opacity-60 mb-4">&copy; 2024 Relaxy Stretch. All rights reserved.</p>
+        <div class="flex justify-center space-x-6 opacity-40">
+            <a href="#" class="hover:opacity-100 italic">Instagram</a>
+            <a href="#" class="hover:opacity-100 italic">YouTube</a>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
